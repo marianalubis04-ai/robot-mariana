@@ -15,3 +15,14 @@ Implementasi sederhana PID Controller menggunakan Python.
 - docker: konfigurasi lingkungan
 - docs: dokumentasi proyek
 - .github/workflows: konfigurasi CI/CD
+
+## PID Controller
+
+The PID controller uses three parameters:
+
+- Kp: Proportional gain
+- Ki: Integral gain
+- Kd: Derivative gain
+
+The controller calculates an output based on
+the difference between setpoint and measurement.
